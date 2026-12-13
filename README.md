@@ -1,38 +1,29 @@
-# Temelden Zirveye
+# Temelden Zirveye 3.0 Beta · Usta Market
 
-Türkçe, birinci şahıs inşaat simülatörü. Tek başına veya 2–4 kişilik bir ekiple beton dök, paletten tuğla taşı ve duvarı boyayarak çıraklıktan müteahhitliğe ilerle.
+**[Windows x64 oyun paketini indir](https://github.com/emrebozan42/temelden-zirveye/releases/download/v3.0.0-beta.1/Temelden-Zirveye-3.0-Usta-Market-Windows-x64.zip)** · [3.0 Beta sürüm sayfası](https://github.com/emrebozan42/temelden-zirveye/releases/tag/v3.0.0-beta.1)
 
-**[Windows x64 test paketini indir](https://github.com/emrebozan42/temelden-zirveye/releases/download/v2.1.0-beta.1/Temelden-Zirveye-2.1-Online-Windows-x64.zip)** · [Sürüm notları](https://github.com/emrebozan42/temelden-zirveye/releases/tag/v2.1.0-beta.1)
+![Usta Market karavanı ve ekipman fiyatları](usta-market.png)
 
-![İki oyuncu Lale şantiyesinde duvar örüyor](santiye.png)
+Her oyuncu ZIP dosyasını **Tümünü ayıkla** ile açsın. `Online` klasörünü `Temelden Zirveye.exe` ile aynı dizinde tutun. GitHub’ın otomatik oluşturduğu “Source code” arşivleri oyunu içermez.
 
-## Farklı şehirlerden aynı şantiyeye bağlanın
+## Kendi evini yap
 
-1. İkiniz de yukarıdaki oyun paketini indirin. ZIP dosyasını **Tümünü ayıkla** ile açın. `Online` klasörü ile `Temelden Zirveye.exe` aynı dizinde kalsın.
-2. İkiniz de oyunun ana menüsünde **Birlikte oyna → Online · Farklı şehirler** seçeneğine girin.
-3. Yalnızca biriniz **Oda aç** düğmesine bassın. İlk oyun için **Çıraklıktan başla** dünyasını seçin. Oda hazır olduğunda `Z3.` ile başlayan kodun tamamını özel mesajla paylaşın.
-4. Diğer oyuncu aynı ekranda kodu yapıştırıp **Odaya katıl** düğmesine bassın. Şantiyede **B → Yanına git** ile buluşabilir, **Enter** ile yazışabilirsiniz.
+İlk ev için **Begonvil** iyi bir başlangıç. Kazıdan demire, kalıptan betona, iç duvarlardan çatıya her parçayı sen ve arkadaşların yerleştiriyorsunuz. İki katlı **Defne** ve **Yakamoz** modellerinde merdiveni kurup üst katta çalışabilirsiniz.
 
-Kodu herkese açık yerlere veya hata bildirimlerine yazmayın. Oda sahibi oyunu açık tutmalı. İlerleme onun bilgisayarına kaydedilir. Tek oyunculu kariyer çevrimdışı da çalışır.
+- **E** ile dışarıdaki raftan ekipman al. **X** ile en yakın hedefe bak. Sol fare tuşunu basılı tutup işi tamamla.
+- Her seferinde bir tuğla taşı. Boş yuvaya bakıp sol tuşla harcı yay. Tuşu bırakıp aynı yere tıklayarak tuğlayı oturt.
+- **U** ile karavanın yönünü bul. Işıklı **Usta Market** panosundaki beş gruptan birine bak ve **E** ile satın al. Sekiz tuğla ördüğünde 1.800 ₺’lik sepeti alabilirsin. Yük kapasiten 1’den 4’e, sonra 8’e ve 16’ya çıkar.
+- **Tab** ile iş defterinden bir sonraki aşamayı ve kaydettiğin diğer evleri gör. Paran ve ekipmanların üç evde de geçerli.
 
-### İlk vardiya
+## İki şehir, bir şantiye
 
-| Yapılacak iş | Kontrol |
-| --- | --- |
-| Hareket et, koş ve etrafına bak | WASD, Shift ve fare |
-| Hortumu, tuğlayı veya ruloyu al | E |
-| Kalıba beton dök, duvara tuğla yerleştir, boya sür | Sol fare tuşu |
-| Aleti bırak | G |
-| Ustanın aramasını cevapla, ikramı al ve teslim et | R ve T |
-| El salla, sünger tuğla veya oyuncak telefon fırlat | H, Q ve F |
-| Telefon, harita ve kayıt menüsü | Tab, M ve Esc |
+1. Herkes aynı **3.0 Beta** paketini açsın.
+2. Oda sahibi bir ev seçip şantiyede **B → Online · Farklı şehirler → Oda aç** yolunu izlesin.
+3. Oda hazır olduğunda `Z3.` ile başlayan kodu arkadaşlarına **özelden** gönder. Misafirler ana menüde **Birlikte oyna → Online · Farklı şehirler** bölümüne girip kodu yapıştırsın ve **Odaya katıl** düğmesine bassın.
+4. **B → Yanına git** ile buluşun, **Enter** ile yazışın. Biri harcı sürebilir, diğeri tuğlayı yerleştirebilir. Karavanda ekip adına oda sahibi alışveriş yapar. İlerleme onun bilgisayarına kaydolur.
 
-## Bağlanırken
+**Q** sünger tuğla, **F** oyuncak telefon, **H** selam. İsabette oyuncu üç saniye yere düşer. Her üçüncü isabette arkadaşının yanına gelip **E** ile kaldırması gerekir. Kimse gelmezse 12 saniye sonra otomatik kalkar.
 
-Oda hazırlanırken kısa bir süre bekleyin. Kod geçersizse oda sahibinin hâlâ oyunda olduğunu ve ikinizin de aynı test sürümünü açtığını kontrol edin. Oda yeniden açılırsa kod da değişir.
+Windows 10/11 x64, .NET Framework 4.8, WebView2 Runtime ve WebGL 2 gerekir. Tek kişi çevrimdışı oynayabilir. Online oda geçici bir [Cloudflare Quick Tunnel](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/) bağlantısı kullanır. Adresin hazır olması biraz sürebilir. Bağlantı zaman aşımına uğrarsa odayı kapatıp yeniden açın ve yeni kodla deneyin. Doğrudan bağlantı da kullanılabilir. Oda kodunu herkese açık bir yerde paylaşmayın.
 
-Online mod, oda sahibinin bilgisayarında yalnızca oyun oturumu için geçici bir [Cloudflare Quick Tunnel](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/) açar. Hizmet test amaçlıdır ve kesintiler olabilir. Oda kapandığında geçici bağlantı da kapanır. Diğer seçenekler doğrudan bağlantı ve ortak yerel ağ veya VPN'dir.
-
-Windows 10/11 x64, .NET Framework 4.8, WebView2 Runtime ve WebGL 2 destekli bir ekran kartı gerekir. Paketteki `OYNA.txt` ayrıntılı kılavuzu içerir. GitHub'ın otomatik oluşturduğu “Source code” arşivlerinde oyun bulunmaz.
-
-Bir sorun yaşarsanız [hata bildirimine](https://github.com/emrebozan42/temelden-zirveye/issues) sürümünüzü, hangi ekranda kaldığınızı ve kodunuzu göstermeyen bir ekran görüntüsü ekleyebilirsiniz.
+Ayrıntılar paketteki `OYNA.txt` dosyasında. [Hata bildir](https://github.com/emrebozan42/temelden-zirveye/issues)
